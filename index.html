@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="sanzz">
+<title>sanzz tools</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1 class="judul">sanzz tools</h1>
+<p class="subjudul">Ini tools untuk berbagai hal. Di sini kalian bisa ngasih saran apa aja dan juga bisa minta fitur baru.</p>
+
+<div id="menu" class="daftar-tools">
+  <button class="tool" onclick="buka('kalkulator')">🧮 Kalkulator</button>
+  <button class="tool" onclick="buka('password')">🔑 Password</button>
+  <button class="tool" onclick="buka('tiktok')">🎵 TikTok</button>
+  <button class="tool" onclick="buka('saran')">💬 Saran</button>
+</div>
+
+<div id="kalkulator" class="tool halaman" hidden>
+  <button class="kembali" onclick="kembali()">← Kembali</button>
+  <h2>Kalkulator</h2>
+  <input type="text" id="layar" value="0" readonly>
+  <div class="tombol">
+    <button onclick="hapusSemua()">C</button>
+    <button onclick="hapus()">⌫</button>
+    <button onclick="tekan('/')">÷</button>
+    <button onclick="tekan('*')">×</button>
+    <button onclick="tekan('7')">7</button>
+    <button onclick="tekan('8')">8</button>
+    <button onclick="tekan('9')">9</button>
+    <button onclick="tekan('-')">−</button>
+    <button onclick="tekan('4')">4</button>
+    <button onclick="tekan('5')">5</button>
+    <button onclick="tekan('6')">6</button>
+    <button onclick="tekan('+')">+</button>
+    <button onclick="tekan('1')">1</button>
+    <button onclick="tekan('2')">2</button>
+    <button onclick="tekan('3')">3</button>
+    <button class="sama" onclick="hitung()">=</button>
+    <button class="nol" onclick="tekan('0')">0</button>
+    <button onclick="tekan('.')">.</button>
+  </div>
+</div>
+
+<div id="password" class="tool halaman" hidden>
+  <button class="kembali" onclick="kembali()">← Kembali</button>
+  <h2>Generator Password</h2>
+  <label>Panjang (6-32): <input type="number" id="panjang" value="12" min="6" max="32"></label>
+  <p id="sandi">-</p>
+  <button class="aksi" onclick="buatSandi()">Buat</button>
+  <button class="aksi" onclick="salinSandi()">Salin</button>
+</div>
+
+<div id="tiktok" class="tool halaman" hidden>
+  <button class="kembali" onclick="kembali()">← Kembali</button>
+  <h2>TikTok Downloader</h2>
+  <input type="url" id="link" placeholder="Tempel link TikTok">
+  <button class="aksi" onclick="ambilTiktok()">Cari</button>
+  <div id="unduhan"></div>
+</div>
+
+<div id="saran" class="tool halaman" hidden>
+  <button class="kembali" onclick="kembali()">← Kembali</button>
+  <h2>Kotak Saran</h2>
+  <input type="text" id="nama" placeholder="Nama (boleh kosong)">
+  <textarea id="pesan" rows="5" placeholder="Tulis saran atau minta fitur"></textarea>
+  <button class="aksi" onclick="kirimSaran()">Kirim via WhatsApp</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

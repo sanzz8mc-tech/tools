@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; padding: 24px 16px; background: #0f172a; color: #e2e8f0; font-family: sans-serif; text-align: center; }
+.judul { font-size: 32px; color: #38bdf8; }
+.subjudul { font-size: 16px; line-height: 1.5; color: #94a3b8; }
+.daftar-tools { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 480px; margin: 24px auto; }
+.tool { padding: 24px 12px; background: #1e293b; border: 1px solid #334155; border-radius: 12px; }
+button.tool { color: #e2e8f0; font-size: 16px; }
+.halaman { max-width: 480px; margin: 24px auto; }
+.kembali { display: block; background: none; border: none; color: #38bdf8; font-size: 16px; }
+input, textarea { padding: 12px; border: none; border-radius: 8px; font: inherit; }
+#layar, #link, #nama, #pesan { width: 100%; margin-bottom: 12px; }
+#layar { font-size: 32px; text-align: right; background: #0f172a; color: #e2e8f0; }
+.tombol { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.tombol button { padding: 18px 0; font-size: 22px; background: #334155; color: #e2e8f0; border: none; border-radius: 10px; }
+.tombol .sama { grid-row: span 2; background: #38bdf8; color: #0f172a; }
+.tombol .nol { grid-column: span 2; }
+#panjang { width: 70px; }
+#sandi { font-family: monospace; font-size: 20px; word-break: break-all; }
+.aksi { padding: 12px 24px; background: #38bdf8; color: #0f172a; border: none; border-radius: 8px; }
+#unduhan a { display: block; margin-top: 12px; color: #38bdf8; }
