@@ -19,3 +19,4 @@ input, textarea { padding: 12px; border: none; border-radius: 8px; font: inherit
 #sandi { font-family: monospace; font-size: 20px; word-break: break-all; }
 .aksi { padding: 12px 24px; background: #38bdf8; color: #0f172a; border: none; border-radius: 8px; }
 #unduhan a { display: block; margin-top: 12px; color: #38bdf8; }
+.logo { width: 80px; height: 80px; object-fit: contain; }
